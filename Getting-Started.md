@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Foreword
 
 FreeCAD is a 3D [parametric modeling application](https://wiki.freecad.org/About_FreeCAD). It is primarily made for mechanical design, but also serves all other uses where you need to model 3D objects with precision and control over modeling history.
