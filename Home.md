@@ -40,7 +40,7 @@ The following table lists all the articles of this wiki that form the backbone o
 ### **How to participate**
 There is plenty to do inside the FreeCAD project, if you are interested in helping us. Of course, there are programming tasks for C++ or Python programmers, but there are also many things you can do even if you cannot code, such as:
 
-* writing documentation and [editing the wiki (en)](https://wiki.freecad.org/WikiPages)
+* writing documentation and [editing the wiki](https://wiki.freecad.org/WikiPages)
 * helping newcomers
 * translating the application and documentation
 * helping with the packaging of the latest release of FreeCAD for your favourite operating system
