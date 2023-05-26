@@ -1,5 +1,5 @@
 ## Introduction
-This is the documentation wiki of [FreeCAD](http://www.freecadweb.org/). There are several ways to use this documentation: by exploring the hubs, by following the manual, or by using the Help menu entries from within FreeCAD. This is a work in progress, written by the community of users and developers of FreeCAD. If you find information that is wrong or missing, please [help FreeCAD](https://wiki.freecad.org/Special:MyLanguage/help_FreeCAD)!
+This is the documentation wiki of [FreeCAD](http://www.freecad.org/). There are several ways to use this documentation: by exploring the hubs, by following the manual, or by using the Help menu entries from within FreeCAD. This is a work in progress, written by the community of users and developers of FreeCAD. If you find information that is wrong or missing, please [help FreeCAD](https://wiki.freecad.org/Special:MyLanguage/help_FreeCAD)!
 
 ## The hubs
 ![image](https://github.com/gauriimaheshwarii/FreeCAD-documentation/assets/100439627/baa120e2-05c5-4d36-8b21-9d0f802e459d) [Users hub](https://wiki.freecad.org/User_hub): This page contains documentation useful for FreeCAD users in general: a list of all the workbenches, detailed instructions on how to install and use the FreeCAD application, tutorials, and all you need to get started.
